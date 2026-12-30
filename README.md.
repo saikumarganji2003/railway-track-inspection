@@ -1,0 +1,19 @@
+Railway Track Inspection Robot
+
+Project Overview
+
+A railway track inspection robot designed to monitor railway track conditions and detect track deflections.
+
+Technologies
+
+- Arduino Uno
+- Sensors
+- Embedded systems
+
+My Contribution
+
+My role in this project was connecting and interfacing the sensors with the Arduino Uno.
+
+Objective
+
+To support railway track inspection by collecting sensor information and communicating relevant data to the railway station.
